@@ -26,10 +26,10 @@ In this example, we'll say you want to configure the Contact entity to run on cr
 3. Find the assembly "Kaskela.PowerAutomateAssistant" and expand the option.
 4. Right click on the Plugin "Kaskela.PowerAutomateAssistant.TrueFieldChange.PreCreate" and select "Register New Step"
 5. Specify the following values (if not specified, leave the default options):
-Message: Create
-Primary Entity: Contact
-Event Pipeline: Pre-operation
-Unsecured Configuration:
+* Message: Create
+* Primary Entity: Contact
+* Event Pipeline: Pre-operation
+* Unsecured Configuration:
 > {
 >  "TextFieldName" : "afk_FlowTriggerField",
 >  "IncludeFalseChanges" : "false",
@@ -38,6 +38,7 @@ Unsecured Configuration:
 >   "emailaddress1"
 >  ]
 > }
+
 
 * The TextFieldName is the text field where the plugin is saving the modified fields.<br/>
 * IncludeFalseChanges is if "Ghost" updates should count as a change (unused in Create)<br/>
@@ -54,11 +55,11 @@ We'll use the same example as Create: Contact record, firstname and emailaddress
 3. Find the assembly "Kaskela.PowerAutomateAssistant" and expand the option.
 4. Right click on the Plugin "Kaskela.PowerAutomateAssistant.TrueFieldChange.PreUpdate" and select "Register New Step"
 5. Specify the following values (if not specified, leave the default options):
-Message: Update
-Primary Entity: Contact
-Filtering Attributes: Select all the fields you want to include (firstname, emailaddress1)
-Event Pipeline: Pre-operation
-Unsecured Configuration:
+* Message: Update
+* Primary Entity: Contact
+* Filtering Attributes: Select all the fields you want to include (firstname, emailaddress1)
+* Event Pipeline: Pre-operation
+* Unsecured Configuration:
 > {
 >  "TextFieldName" : "afk_FlowTriggerField",
 >  "IncludeFalseChanges" : "false",
@@ -69,7 +70,7 @@ Unsecured Configuration:
 > }
 
 * The TextFieldName is the text field where the plugin is saving the modified fields.<br/>
-* IncludeFalseChanges is if "Ghost" updates should count as a change (unused in Create)<br/>
+* IncludeFalseChanges is if "Ghost" updates should count as a change.<br/>
 * TriggerFields is an array of the fields that should be evaluated.<br/>
 6. Click Register New Step
 7. Right-click on the newly created step and select "Register New Image" and set the following values:
