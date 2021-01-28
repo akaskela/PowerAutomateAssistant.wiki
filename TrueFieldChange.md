@@ -1,6 +1,6 @@
 # Overview
 The plugins in the namespace Kaskela.PowerAutomateAssistant.TrueFieldChange are used to overcome two limitations with Power Automate:
-1. On an Update step, if you haev multiple trigger fields you don't know which one caused the update.
+1. On an Update step, if you have multiple trigger fields you don't know which one caused the update.
 2. In the Common Data Service, in some cases a field will trigger an update even if the field doesn't change. This is typically where a record is saved through the SDK with retrieved values. This plugin will allow you to configure if those "ghost" updates should register as a change.
 
 These plugins (one for create and one for update) allow you to solve both of these issues by configuring steps in the Plugin Registration Tool. 
@@ -95,7 +95,7 @@ I've confirmed these field types work, setting from null to a value, a value to 
 * Float
 * Money
 * Whole Number
-I have not tested the Regarding field but that should work based on the Lookup / Customer / Owner evaluations.
+* I have not tested the Regarding field but that should work based on the Lookup / Customer / Owner evaluations.
 
 ## Unsupported Fields
 I have not tested these fields and would not expect them to work:
